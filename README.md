@@ -110,7 +110,7 @@ A platform concept that connects people with local service professionals such as
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vijaym09/vijaym09/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/vijaym09/vijaym09/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
 
