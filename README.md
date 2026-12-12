@@ -108,11 +108,13 @@ A platform concept that connects people with local service professionals such as
 
 ## 🐍 Contribution Activity
 
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vijaym09/vijaym09/output/github-contribution-grid-snake-dark.svg" />
+![GitHub Snake Dark](https://raw.githubusercontent.com/vijaym09/vijaym09/output/github-contribution-grid-snake-dark.svg)
 
 </div>
+
 
 ---
 
