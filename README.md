@@ -1,7 +1,7 @@
  
 <div align="center">
 
-#  Hi, I'm Vijay Malviya
+# 👋 Hi, I'm Vijay Malviya
 
 ### 💻 Full-Stack Developer | 🤖 AI/ML Explorer | 🚀 Tech Enthusiast
 
@@ -72,4 +72,88 @@ A platform designed to help students and working professionals find suitable roo
 - Match based on budget, location and lifestyle.
 - Simplify the accommodation discovery process.
 
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB
+**Tech Stack:** React.js, Node.js, Express.js, MongoDB.
+
+### 📰 News Authenticator
+**Fake News Detection Tool**
+
+A project focused on identifying potentially misleading news and helping users evaluate the credibility of online information.
+
+**Tech Stack:** Web Technologies, JavaScript and Machine Learning concepts.
+
+### 🔧 SewaSetu
+**Local Service Finder**
+
+A platform concept that connects people with local service professionals such as electricians, plumbers and carpenters.
+
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vijaym09&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijaym09&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=vijaym09&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/vijaym09/vijaym09/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+- 🤖 Machine Learning and Artificial Intelligence.
+- 🐍 Python Programming.
+- 📊 Data Analytics and SQL.
+- 🌐 Full-Stack Development.
+- 🧠 Problem Solving and Software Engineering.
+
+---
+
+## 🎯 My Goals
+
+- Build meaningful real-world applications.
+- Improve my problem-solving skills.
+- Contribute to open-source projects.
+- Explore AI-powered applications.
+- Connect and collaborate with developers.
+
+---
+
+## 🤝 Let's Connect
+
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-vijaym09-181717?style=for-the-badge&logo=github)](https://github.com/vijaym09)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vijay-malviya-411704303/)
+
+</div>
+
+
+---
+
+<div align="center">
+
+### 💡 "The best way to learn technology is to build with it."
+
+**Thanks for visiting my profile! Happy Coding! 🚀**
+
+</div>
