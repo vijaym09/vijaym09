@@ -1,7 +1,7 @@
  
 <div align="center">
 
-# 👋 Hi, I'm Vijay Malviya
+# Hi, I'm Vijay Malviya
 
 ### 💻 Full-Stack Developer | 🤖 AI/ML Explorer | 🚀 Tech Enthusiast
 
